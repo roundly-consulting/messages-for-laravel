@@ -1,0 +1,1015 @@
+{
+    "direct_keys": {
+        "pair": "14:ContractPerson:1|14:ContractPerson:2",
+        "pair_reversed": "14:ContractPerson:1|14:ContractPerson:2",
+        "self": "14:ContractPerson:1|14:ContractPerson:1",
+        "in_context": "c:c070ac5e1f4e219def41baac9c8b8ddf2ec540e6a1a8568022e0d2eec88ff075",
+        "stored": "14:ContractPerson:1|14:ContractPerson:2"
+    },
+    "channels": {
+        "participant": "messaging.participant.contractperson.1",
+        "thread": [
+            "messaging.thread.2"
+        ],
+        "alias": "messaging.participant.ContractPerson.7",
+        "alias_unsafe": "messaging.participant.d59a159d1113876f.7",
+        "type": "messaging.participant.contractperson.7",
+        "name": "messaging.participant.team_member.7"
+    },
+    "broadcasts": [
+        {
+            "step": "direct",
+            "event": "messaging.participant.joined",
+            "channels": [
+                "private-messaging.thread.1"
+            ],
+            "payload": {
+                "id": 1,
+                "participant": {
+                    "id": 1,
+                    "type": "ContractPerson",
+                    "name": "Ada"
+                },
+                "read_at": null,
+                "joined_at": "2026-01-02 03:04:06",
+                "left_at": null
+            }
+        },
+        {
+            "step": "direct",
+            "event": "messaging.message.sent",
+            "channels": [
+                "private-messaging.thread.1"
+            ],
+            "payload": {
+                "id": 1,
+                "sender": null,
+                "message": "messages::messages.system.participant_joined",
+                "sent_at": "2026-01-02 03:04:06",
+                "updated_at": "2026-01-02 03:04:06",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "direct",
+            "event": "messaging.participant.joined",
+            "channels": [
+                "private-messaging.thread.1"
+            ],
+            "payload": {
+                "id": 2,
+                "participant": {
+                    "id": 2,
+                    "type": "ContractPerson",
+                    "name": "Bob"
+                },
+                "read_at": null,
+                "joined_at": "2026-01-02 03:04:06",
+                "left_at": null
+            }
+        },
+        {
+            "step": "direct",
+            "event": "messaging.message.sent",
+            "channels": [
+                "private-messaging.thread.1"
+            ],
+            "payload": {
+                "id": 2,
+                "sender": null,
+                "message": "messages::messages.system.participant_joined",
+                "sent_at": "2026-01-02 03:04:06",
+                "updated_at": "2026-01-02 03:04:06",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "direct",
+            "event": "messaging.thread.created",
+            "channels": [
+                "private-messaging.participant.contractperson.1",
+                "private-messaging.participant.contractperson.2"
+            ],
+            "payload": {
+                "id": 1,
+                "name": null,
+                "is_public": false,
+                "everyone_can_join": false
+            }
+        },
+        {
+            "step": "group",
+            "event": "messaging.participant.joined",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 3,
+                "participant": {
+                    "id": 1,
+                    "type": "ContractPerson",
+                    "name": "Ada"
+                },
+                "read_at": null,
+                "joined_at": "2026-01-02 03:04:07",
+                "left_at": null
+            }
+        },
+        {
+            "step": "group",
+            "event": "messaging.message.sent",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 3,
+                "sender": null,
+                "message": "messages::messages.system.participant_joined",
+                "sent_at": "2026-01-02 03:04:07",
+                "updated_at": "2026-01-02 03:04:07",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "group",
+            "event": "messaging.participant.joined",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 4,
+                "participant": {
+                    "id": 2,
+                    "type": "ContractPerson",
+                    "name": "Bob"
+                },
+                "read_at": null,
+                "joined_at": "2026-01-02 03:04:07",
+                "left_at": null
+            }
+        },
+        {
+            "step": "group",
+            "event": "messaging.message.sent",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 4,
+                "sender": null,
+                "message": "messages::messages.system.participant_joined",
+                "sent_at": "2026-01-02 03:04:07",
+                "updated_at": "2026-01-02 03:04:07",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "group",
+            "event": "messaging.thread.created",
+            "channels": [
+                "private-messaging.participant.contractperson.1",
+                "private-messaging.participant.contractperson.2"
+            ],
+            "payload": {
+                "id": 2,
+                "name": "Crew",
+                "is_public": false,
+                "everyone_can_join": false
+            }
+        },
+        {
+            "step": "send",
+            "event": "messaging.message.sent",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 5,
+                "sender": {
+                    "id": 1,
+                    "type": "ContractPerson",
+                    "name": "Ada"
+                },
+                "message": "Hello crew, this is the first message of our shared thread.",
+                "sent_at": "2026-01-02 03:04:08",
+                "updated_at": "2026-01-02 03:04:08",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "reply",
+            "event": "messaging.message.sent",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 6,
+                "sender": {
+                    "id": 2,
+                    "type": "ContractPerson",
+                    "name": "Bob"
+                },
+                "message": "Hi Ada",
+                "sent_at": "2026-01-02 03:04:09",
+                "updated_at": "2026-01-02 03:04:09",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "direct-send",
+            "event": "messaging.message.sent",
+            "channels": [
+                "private-messaging.thread.1"
+            ],
+            "payload": {
+                "id": 7,
+                "sender": {
+                    "id": 2,
+                    "type": "ContractPerson",
+                    "name": "Bob"
+                },
+                "message": "ping",
+                "sent_at": "2026-01-02 03:04:10",
+                "updated_at": "2026-01-02 03:04:10",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "add",
+            "event": "messaging.participant.joined",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 5,
+                "participant": {
+                    "id": 3,
+                    "type": "ContractPerson",
+                    "name": null
+                },
+                "read_at": null,
+                "joined_at": "2026-01-02 03:04:11",
+                "left_at": null
+            }
+        },
+        {
+            "step": "add",
+            "event": "messaging.message.sent",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 8,
+                "sender": null,
+                "message": "messages::messages.system.participant_joined",
+                "sent_at": "2026-01-02 03:04:11",
+                "updated_at": "2026-01-02 03:04:11",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "read",
+            "event": "messaging.participant.read",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 4,
+                "participant": {
+                    "id": 2,
+                    "type": "ContractPerson",
+                    "name": "Bob"
+                },
+                "read_at": "2026-01-02 03:04:12",
+                "joined_at": "2026-01-02 03:04:07",
+                "left_at": null
+            }
+        },
+        {
+            "step": "after-read",
+            "event": "messaging.message.sent",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 9,
+                "sender": {
+                    "id": 1,
+                    "type": "ContractPerson",
+                    "name": "Ada"
+                },
+                "message": "Anyone there?",
+                "sent_at": "2026-01-02 03:04:13",
+                "updated_at": "2026-01-02 03:04:13",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "edit",
+            "event": "messaging.message.updated",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 5,
+                "sender": {
+                    "id": 1,
+                    "type": "ContractPerson",
+                    "name": "Ada"
+                },
+                "message": "Hello crew!",
+                "sent_at": "2026-01-02 03:04:08",
+                "updated_at": "2026-01-02 03:04:14",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "unsend",
+            "event": "messaging.message.unsent",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 6,
+                "sender": {
+                    "id": 2,
+                    "type": "ContractPerson",
+                    "name": "Bob"
+                },
+                "message": null,
+                "sent_at": "2026-01-02 03:04:09",
+                "updated_at": "2026-01-02 03:04:15",
+                "deleted_at": "2026-01-02 03:04:15"
+            }
+        },
+        {
+            "step": "restore",
+            "event": "messaging.message.updated",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 6,
+                "sender": {
+                    "id": 2,
+                    "type": "ContractPerson",
+                    "name": "Bob"
+                },
+                "message": "Hi Ada",
+                "sent_at": "2026-01-02 03:04:09",
+                "updated_at": "2026-01-02 03:04:16",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "restore",
+            "event": "messaging.message.restored",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 6,
+                "sender": {
+                    "id": 2,
+                    "type": "ContractPerson",
+                    "name": "Bob"
+                },
+                "message": "Hi Ada",
+                "sent_at": "2026-01-02 03:04:09",
+                "updated_at": "2026-01-02 03:04:16",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "unsend-again",
+            "event": "messaging.message.unsent",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 6,
+                "sender": {
+                    "id": 2,
+                    "type": "ContractPerson",
+                    "name": "Bob"
+                },
+                "message": null,
+                "sent_at": "2026-01-02 03:04:09",
+                "updated_at": "2026-01-02 03:04:17",
+                "deleted_at": "2026-01-02 03:04:17"
+            }
+        },
+        {
+            "step": "typing",
+            "event": "messaging.participant.typing",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "thread_id": 2,
+                "participant": {
+                    "id": 1,
+                    "type": "ContractPerson",
+                    "name": "Ada"
+                }
+            }
+        },
+        {
+            "step": "rename",
+            "event": "messaging.message.sent",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 10,
+                "sender": null,
+                "message": "messages::messages.system.thread_renamed",
+                "sent_at": "2026-01-02 03:04:19",
+                "updated_at": "2026-01-02 03:04:19",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "promote",
+            "event": "messaging.participant.read",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 4,
+                "participant": {
+                    "id": 2,
+                    "type": "ContractPerson",
+                    "name": "Bob"
+                },
+                "read_at": "2026-01-02 03:04:12",
+                "joined_at": "2026-01-02 03:04:07",
+                "left_at": null
+            }
+        },
+        {
+            "step": "leave",
+            "event": "messaging.participant.left",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 5,
+                "participant": {
+                    "id": 3,
+                    "type": "ContractPerson",
+                    "name": null
+                },
+                "read_at": null,
+                "joined_at": "2026-01-02 03:04:11",
+                "left_at": "2026-01-02 03:04:21"
+            }
+        },
+        {
+            "step": "leave",
+            "event": "messaging.message.sent",
+            "channels": [
+                "private-messaging.thread.2"
+            ],
+            "payload": {
+                "id": 11,
+                "sender": null,
+                "message": "messages::messages.system.participant_left",
+                "sent_at": "2026-01-02 03:04:21",
+                "updated_at": "2026-01-02 03:04:21",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "public",
+            "event": "messaging.participant.joined",
+            "channels": [
+                "private-messaging.thread.3"
+            ],
+            "payload": {
+                "id": 6,
+                "participant": {
+                    "id": 3,
+                    "type": "ContractPerson",
+                    "name": null
+                },
+                "read_at": null,
+                "joined_at": "2026-01-02 03:04:22",
+                "left_at": null
+            }
+        },
+        {
+            "step": "public",
+            "event": "messaging.message.sent",
+            "channels": [
+                "private-messaging.thread.3"
+            ],
+            "payload": {
+                "id": 12,
+                "sender": null,
+                "message": "messages::messages.system.participant_joined",
+                "sent_at": "2026-01-02 03:04:22",
+                "updated_at": "2026-01-02 03:04:22",
+                "deleted_at": null
+            }
+        },
+        {
+            "step": "public",
+            "event": "messaging.thread.created",
+            "channels": [
+                "messaging"
+            ],
+            "payload": {
+                "id": 3,
+                "name": "Lobby",
+                "is_public": true,
+                "everyone_can_join": true
+            }
+        },
+        {
+            "step": "read-direct",
+            "event": "messaging.participant.read",
+            "channels": [
+                "private-messaging.thread.1"
+            ],
+            "payload": {
+                "id": 1,
+                "participant": {
+                    "id": 1,
+                    "type": "ContractPerson",
+                    "name": "Ada"
+                },
+                "read_at": "2026-01-02 03:04:23",
+                "joined_at": "2026-01-02 03:04:06",
+                "left_at": null
+            }
+        }
+    ],
+    "messages": [
+        {
+            "id": 3,
+            "thread_id": 2,
+            "type": "system",
+            "body": "messages::messages.system.participant_joined",
+            "preview": "Ada joined the conversation.",
+            "is_deleted": false,
+            "sender": null,
+            "reply_to": null,
+            "sent_at": "2026-01-02T03:04:07+00:00",
+            "edited_at": null
+        },
+        {
+            "id": 4,
+            "thread_id": 2,
+            "type": "system",
+            "body": "messages::messages.system.participant_joined",
+            "preview": "Bob joined the conversation.",
+            "is_deleted": false,
+            "sender": null,
+            "reply_to": null,
+            "sent_at": "2026-01-02T03:04:07+00:00",
+            "edited_at": null
+        },
+        {
+            "id": 5,
+            "thread_id": 2,
+            "type": "text",
+            "body": "Hello crew!",
+            "preview": "Hello crew!",
+            "is_deleted": false,
+            "sender": {
+                "id": 1,
+                "type": "ContractPerson",
+                "name": "Ada"
+            },
+            "reply_to": null,
+            "sent_at": "2026-01-02T03:04:08+00:00",
+            "edited_at": "2026-01-02T03:04:14+00:00"
+        },
+        {
+            "id": 6,
+            "thread_id": 2,
+            "type": "text",
+            "body": null,
+            "preview": "This message was deleted.",
+            "is_deleted": true,
+            "sender": {
+                "id": 2,
+                "type": "ContractPerson",
+                "name": "Bob"
+            },
+            "reply_to": {
+                "id": 5,
+                "excerpt": "Hello crew, this is the first message of our shared thread.",
+                "sender_id": 1,
+                "sender_type": "ContractPerson"
+            },
+            "sent_at": "2026-01-02T03:04:09+00:00",
+            "edited_at": null
+        },
+        {
+            "id": 8,
+            "thread_id": 2,
+            "type": "system",
+            "body": "messages::messages.system.participant_joined",
+            "preview": "An unnamed participant joined the conversation.",
+            "is_deleted": false,
+            "sender": null,
+            "reply_to": null,
+            "sent_at": "2026-01-02T03:04:11+00:00",
+            "edited_at": null
+        },
+        {
+            "id": 9,
+            "thread_id": 2,
+            "type": "text",
+            "body": "Anyone there?",
+            "preview": "Anyone there?",
+            "is_deleted": false,
+            "sender": {
+                "id": 1,
+                "type": "ContractPerson",
+                "name": "Ada"
+            },
+            "reply_to": null,
+            "sent_at": "2026-01-02T03:04:13+00:00",
+            "edited_at": null
+        },
+        {
+            "id": 10,
+            "thread_id": 2,
+            "type": "system",
+            "body": "messages::messages.system.thread_renamed",
+            "preview": "The conversation was renamed to Crew HQ.",
+            "is_deleted": false,
+            "sender": null,
+            "reply_to": null,
+            "sent_at": "2026-01-02T03:04:19+00:00",
+            "edited_at": null
+        },
+        {
+            "id": 11,
+            "thread_id": 2,
+            "type": "system",
+            "body": "messages::messages.system.participant_left",
+            "preview": "An unnamed participant left the conversation.",
+            "is_deleted": false,
+            "sender": null,
+            "reply_to": null,
+            "sent_at": "2026-01-02T03:04:21+00:00",
+            "edited_at": null
+        }
+    ],
+    "inbox": {
+        "ada": [
+            {
+                "id": 2,
+                "name": "Crew HQ",
+                "is_direct": false,
+                "is_public": false,
+                "is_archived": false,
+                "last_activity_at": "2026-01-02T03:04:21+00:00",
+                "unread_count": 5,
+                "latest_message": {
+                    "id": 11,
+                    "thread_id": 2,
+                    "type": "system",
+                    "body": "messages::messages.system.participant_left",
+                    "preview": "An unnamed participant left the conversation.",
+                    "is_deleted": false,
+                    "sender": null,
+                    "reply_to": null,
+                    "sent_at": "2026-01-02T03:04:21+00:00",
+                    "edited_at": null
+                },
+                "participants": [
+                    {
+                        "id": 3,
+                        "role": "owner",
+                        "read_at": null,
+                        "joined_at": "2026-01-02T03:04:07+00:00",
+                        "participant": {
+                            "id": 1,
+                            "type": "ContractPerson",
+                            "name": "Ada"
+                        }
+                    },
+                    {
+                        "id": 4,
+                        "role": "admin",
+                        "read_at": "2026-01-02T03:04:12+00:00",
+                        "joined_at": "2026-01-02T03:04:07+00:00",
+                        "participant": {
+                            "id": 2,
+                            "type": "ContractPerson",
+                            "name": "Bob"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 1,
+                "name": null,
+                "is_direct": true,
+                "is_public": false,
+                "is_archived": false,
+                "last_activity_at": "2026-01-02T03:04:10+00:00",
+                "unread_count": 0,
+                "latest_message": {
+                    "id": 7,
+                    "thread_id": 1,
+                    "type": "text",
+                    "body": "ping",
+                    "preview": "ping",
+                    "is_deleted": false,
+                    "sender": {
+                        "id": 2,
+                        "type": "ContractPerson",
+                        "name": "Bob"
+                    },
+                    "reply_to": null,
+                    "sent_at": "2026-01-02T03:04:10+00:00",
+                    "edited_at": null
+                },
+                "participants": [
+                    {
+                        "id": 1,
+                        "role": null,
+                        "read_at": "2026-01-02T03:04:23+00:00",
+                        "joined_at": "2026-01-02T03:04:06+00:00",
+                        "participant": {
+                            "id": 1,
+                            "type": "ContractPerson",
+                            "name": "Ada"
+                        }
+                    },
+                    {
+                        "id": 2,
+                        "role": null,
+                        "read_at": null,
+                        "joined_at": "2026-01-02T03:04:06+00:00",
+                        "participant": {
+                            "id": 2,
+                            "type": "ContractPerson",
+                            "name": "Bob"
+                        }
+                    }
+                ]
+            }
+        ],
+        "bob": [
+            {
+                "id": 2,
+                "name": "Crew HQ",
+                "is_direct": false,
+                "is_public": false,
+                "is_archived": false,
+                "last_activity_at": "2026-01-02T03:04:21+00:00",
+                "unread_count": 3,
+                "latest_message": {
+                    "id": 11,
+                    "thread_id": 2,
+                    "type": "system",
+                    "body": "messages::messages.system.participant_left",
+                    "preview": "An unnamed participant left the conversation.",
+                    "is_deleted": false,
+                    "sender": null,
+                    "reply_to": null,
+                    "sent_at": "2026-01-02T03:04:21+00:00",
+                    "edited_at": null
+                },
+                "participants": [
+                    {
+                        "id": 3,
+                        "role": "owner",
+                        "read_at": null,
+                        "joined_at": "2026-01-02T03:04:07+00:00",
+                        "participant": {
+                            "id": 1,
+                            "type": "ContractPerson",
+                            "name": "Ada"
+                        }
+                    },
+                    {
+                        "id": 4,
+                        "role": "admin",
+                        "read_at": "2026-01-02T03:04:12+00:00",
+                        "joined_at": "2026-01-02T03:04:07+00:00",
+                        "participant": {
+                            "id": 2,
+                            "type": "ContractPerson",
+                            "name": "Bob"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 1,
+                "name": null,
+                "is_direct": true,
+                "is_public": false,
+                "is_archived": false,
+                "last_activity_at": "2026-01-02T03:04:10+00:00",
+                "unread_count": 2,
+                "latest_message": {
+                    "id": 7,
+                    "thread_id": 1,
+                    "type": "text",
+                    "body": "ping",
+                    "preview": "ping",
+                    "is_deleted": false,
+                    "sender": {
+                        "id": 2,
+                        "type": "ContractPerson",
+                        "name": "Bob"
+                    },
+                    "reply_to": null,
+                    "sent_at": "2026-01-02T03:04:10+00:00",
+                    "edited_at": null
+                },
+                "participants": [
+                    {
+                        "id": 1,
+                        "role": null,
+                        "read_at": "2026-01-02T03:04:23+00:00",
+                        "joined_at": "2026-01-02T03:04:06+00:00",
+                        "participant": {
+                            "id": 1,
+                            "type": "ContractPerson",
+                            "name": "Ada"
+                        }
+                    },
+                    {
+                        "id": 2,
+                        "role": null,
+                        "read_at": null,
+                        "joined_at": "2026-01-02T03:04:06+00:00",
+                        "participant": {
+                            "id": 2,
+                            "type": "ContractPerson",
+                            "name": "Bob"
+                        }
+                    }
+                ]
+            }
+        ],
+        "cy": [
+            {
+                "id": 3,
+                "name": "Lobby",
+                "is_direct": false,
+                "is_public": true,
+                "is_archived": false,
+                "last_activity_at": "2026-01-02T03:04:22+00:00",
+                "unread_count": 1,
+                "latest_message": {
+                    "id": 12,
+                    "thread_id": 3,
+                    "type": "system",
+                    "body": "messages::messages.system.participant_joined",
+                    "preview": "An unnamed participant joined the conversation.",
+                    "is_deleted": false,
+                    "sender": null,
+                    "reply_to": null,
+                    "sent_at": "2026-01-02T03:04:22+00:00",
+                    "edited_at": null
+                },
+                "participants": [
+                    {
+                        "id": 6,
+                        "role": "owner",
+                        "read_at": null,
+                        "joined_at": "2026-01-02T03:04:22+00:00",
+                        "participant": {
+                            "id": 3,
+                            "type": "ContractPerson",
+                            "name": null
+                        }
+                    }
+                ]
+            }
+        ]
+    },
+    "thread_with_context": {
+        "id": 2,
+        "name": "Crew HQ",
+        "is_direct": false,
+        "is_public": false,
+        "is_archived": false,
+        "last_activity_at": "2026-01-02T03:04:21+00:00",
+        "context": {
+            "id": 1,
+            "type": "Company"
+        }
+    },
+    "thread_bare": {
+        "id": 3,
+        "name": "Lobby",
+        "is_direct": false,
+        "is_public": true,
+        "is_archived": false,
+        "last_activity_at": "2026-01-02T03:04:22+00:00"
+    },
+    "participants": [
+        {
+            "id": 3,
+            "role": "owner",
+            "read_at": null,
+            "joined_at": "2026-01-02T03:04:07+00:00",
+            "participant": {
+                "id": 1,
+                "type": "ContractPerson",
+                "name": "Ada"
+            }
+        },
+        {
+            "id": 4,
+            "role": "admin",
+            "read_at": "2026-01-02T03:04:12+00:00",
+            "joined_at": "2026-01-02T03:04:07+00:00",
+            "participant": {
+                "id": 2,
+                "type": "ContractPerson",
+                "name": "Bob"
+            }
+        },
+        {
+            "id": 5,
+            "role": "member",
+            "read_at": null,
+            "joined_at": "2026-01-02T03:04:11+00:00",
+            "participant": {
+                "id": 3,
+                "type": "ContractPerson",
+                "name": null
+            }
+        }
+    ],
+    "unread": {
+        "ada": {
+            "crew": 5,
+            "direct": 0,
+            "all": 5,
+            "acme": 5
+        },
+        "bob": {
+            "crew": 3,
+            "direct": 2,
+            "all": 5,
+            "acme": 3
+        },
+        "cy": {
+            "crew": 0,
+            "all": 1
+        }
+    },
+    "read_receipts": {
+        "hello_seen_by": [
+            4
+        ],
+        "late_seen_by": [],
+        "ping_read_by_ada": true,
+        "ping_read_by_bob": false,
+        "late_read_by_bob": false
+    },
+    "previews": {
+        "latest_crew": "An unnamed participant left the conversation.",
+        "latest_direct": "ping",
+        "unsent": "This message was deleted."
+    },
+    "notification": {
+        "message_id": 9,
+        "thread_id": 2,
+        "preview": "Anyone there?",
+        "sender_id": 1,
+        "sender_type": "ContractPerson"
+    },
+    "notification_system": {
+        "message_id": 3,
+        "thread_id": 2,
+        "preview": "Ada joined the conversation.",
+        "sender_id": null,
+        "sender_type": null
+    },
+    "errors": {
+        "send_after_leaving": "[ContractPerson:3] is not authorized to send messages to this thread.",
+        "reply_across_threads": "A reply must target a message in the same thread.",
+        "direct_is_closed": "A direct thread takes no new participants; start a group thread to bring someone in.",
+        "ownership_by_transfer": "Ownership changes hands only through transferOwnership().",
+        "owner_must_transfer": "The owner must transferOwnership() before leaving the thread.",
+        "requires_role": "[ContractPerson:2] requires the owner role to change participant roles.",
+        "not_a_participant": "[ContractPerson:3] is not a participant of this thread.",
+        "not_the_owner": "[ContractPerson:2] requires the owner role to transfer ownership.",
+        "direct_has_no_roles": "A direct thread has no roles to change.",
+        "already_deleted": "Message [6] has been deleted and can no longer be modified.",
+        "edit_by_other": "[ContractPerson:2] is not authorized to edit this message.",
+        "message_in_another_thread": "Message [5] belongs to another thread.",
+        "join_closed_thread": "[ContractPerson:3] is not authorized to join this thread."
+    },
+    "pruned": 8,
+    "after_prune": {
+        "crew_latest": null,
+        "crew_remaining": 0,
+        "unread_bob_crew": 0
+    }
+}
