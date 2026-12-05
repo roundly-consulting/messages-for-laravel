@@ -103,3 +103,11 @@ describe('on a direct thread', function () {
         expect(Participant::query()->whereNotNull('role')->count())->toBe(0);
     })->with(['as a participant' => 'alice', 'trusted' => null]);
 });
+
+it('words the ownership errors without naming a PHP method, so both twins share them', function (string $locale) {
+    app()->setLocale($locale);
+
+    foreach (['ownership-by-transfer', 'owner-must-transfer'] as $key) {
+        expect(trans("messages::messages.participation.{$key}"))->not->toContain('transferOwnership()');
+    }
+})->with(['en', 'sk']);

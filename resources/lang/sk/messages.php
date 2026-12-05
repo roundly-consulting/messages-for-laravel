@@ -6,8 +6,8 @@ return [
     'participation' => [
         'interface-required' => 'Trieda :class neimplementuje rozhranie :interface.',
         'not-a-participant' => '[:participant] nie je účastníkom tejto konverzácie.',
-        'ownership-by-transfer' => 'Vlastníctvo je možné odovzdať iba cez transferOwnership().',
-        'owner-must-transfer' => 'Vlastník musí pred opustením konverzácie odovzdať vlastníctvo cez transferOwnership().',
+        'ownership-by-transfer' => 'Vlastníctvo je možné odovzdať iba prevodom vlastníctva.',
+        'owner-must-transfer' => 'Vlastník musí pred opustením konverzácie odovzdať vlastníctvo.',
         'not-the-owner' => '[:participant] nie je vlastníkom tejto konverzácie, preto nemôže vlastníctvo odovzdať.',
         'direct-has-no-roles' => 'Priama konverzácia nemá žiadne roly, ktoré by bolo možné zmeniť.',
         'direct-is-closed' => 'Do priamej konverzácie nemožno pridať ďalších účastníkov. Ak chcete niekoho prizvať, začnite skupinovú konverzáciu.',

@@ -34,14 +34,14 @@ final class ParticipationException extends Exception
     {
         $message = trans('messages::messages.participation.ownership-by-transfer');
 
-        return new self(is_string($message) ? $message : 'Ownership changes hands only through transferOwnership().');
+        return new self(is_string($message) ? $message : 'Ownership changes hands only through an ownership transfer.');
     }
 
     public static function ownerMustTransferFirst(): self
     {
         $message = trans('messages::messages.participation.owner-must-transfer');
 
-        return new self(is_string($message) ? $message : 'The owner must transferOwnership() before leaving the thread.');
+        return new self(is_string($message) ? $message : 'The owner must transfer ownership before leaving the thread.');
     }
 
     public static function notTheOwner(Model $model): self

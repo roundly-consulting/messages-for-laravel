@@ -6,8 +6,8 @@ return [
     'participation' => [
         'interface-required' => 'Missing implementation of the :interface interface for class :class.',
         'not-a-participant' => '[:participant] is not a participant of this thread.',
-        'ownership-by-transfer' => 'Ownership changes hands only through transferOwnership().',
-        'owner-must-transfer' => 'The owner must transferOwnership() before leaving the thread.',
+        'ownership-by-transfer' => 'Ownership changes hands only through an ownership transfer.',
+        'owner-must-transfer' => 'The owner must transfer ownership before leaving the thread.',
         'not-the-owner' => '[:participant] does not own this thread, so has no ownership to transfer.',
         'direct-has-no-roles' => 'A direct thread has no roles to change.',
         'direct-is-closed' => 'A direct thread takes no new participants; start a group thread to bring someone in.',
