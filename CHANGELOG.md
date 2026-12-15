@@ -4,6 +4,13 @@ All notable changes to `messages-for-laravel` are documented in this file. The f
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- A role change reads, checks and writes under the thread lock, as an ownership transfer does, so a
+  racing transfer cannot leave the thread without an owner.
+
 ## 2.2.0 - 2026-11-16
 
 ### Added
