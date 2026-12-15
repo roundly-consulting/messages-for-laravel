@@ -34,20 +34,28 @@ final class SetParticipantRole
             throw ParticipationException::directThreadHasNoRoles();
         }
 
-        $participant = $data->thread
-            ->participants()
-            ->whereMorphedTo('participant', $data->participant)
-            ->first();
+        // Read, check and write under the thread's row lock, as TransferOwnership does: a
+        // transfer racing this change must not leave the thread without an owner.
+        $participant = $data->thread->getConnection()->transaction(function () use ($data): Participant {
+            $data->thread->newQueryWithoutScopes()->whereKey($data->thread->getKey())->lockForUpdate()->first();
 
-        if (! $participant instanceof Participant) {
-            throw ParticipationException::notAParticipant($data->participant);
-        }
+            $participant = $data->thread
+                ->participants()
+                ->whereMorphedTo('participant', $data->participant)
+                ->first();
 
-        if ($participant->role === ParticipantRole::Owner) {
-            throw ParticipationException::ownershipOnlyByTransfer();
-        }
+            if (! $participant instanceof Participant) {
+                throw ParticipationException::notAParticipant($data->participant);
+            }
 
-        $participant->forceFill(['role' => $data->role])->save();
+            if ($participant->role === ParticipantRole::Owner) {
+                throw ParticipationException::ownershipOnlyByTransfer();
+            }
+
+            $participant->forceFill(['role' => $data->role])->save();
+
+            return $participant;
+        });
 
         // A loaded relation would still answer `participationOf()` with the old role.
         $data->thread->unsetRelation('participants');

@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Event;
 use RoundlyConsulting\Messages\Actions\AddParticipant;
 use RoundlyConsulting\Messages\Actions\ArchiveThread;
@@ -318,3 +319,28 @@ describe('role changes cannot move ownership', function () {
             ->and($this->thread->roleOf($this->owner))->toBe(ParticipantRole::Admin);
     });
 });
+
+it('regression: changes a role under the thread lock, as a transfer does', function () {
+    $owner = User::create();
+    $member = User::create();
+    $thread = crew($owner, $member);
+
+    $queries = [];
+    DB::listen(function ($query) use (&$queries): void {
+        $queries[] = strtolower($query->sql);
+    });
+
+    app(SetParticipantRole::class)->execute(new SetParticipantRoleData(
+        thread: $thread,
+        participant: $member,
+        role: ParticipantRole::Admin,
+        actor: $owner,
+    ));
+
+    $locked = collect($queries)->search(fn (string $sql): bool => str_contains($sql, 'messaging_threads') && str_contains($sql, 'for update'));
+    $written = collect($queries)->search(fn (string $sql): bool => str_starts_with($sql, 'update') && str_contains($sql, 'messaging_participants'));
+
+    expect($locked)->toBeInt()
+        ->and($written)->toBeInt()
+        ->and($locked < $written)->toBeTrue();
+})->skip(fn (): bool => DB::getDriverName() === 'sqlite', 'SQLite compiles no row locks');
