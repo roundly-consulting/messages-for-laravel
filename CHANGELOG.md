@@ -6,10 +6,15 @@ All notable changes to `messages-for-laravel` are documented in this file. The f
 
 ## Unreleased
 
+## 2.2.1 - 2026-12-16
+
 ### Fixed
 
 - A role change reads, checks and writes under the thread lock, as an ownership transfer does, so a
   racing transfer cannot leave the thread without an owner.
+- The ownership error messages no longer name a PHP method: "Ownership changes hands only through
+  an ownership transfer." and "The owner must transfer ownership before leaving the thread." (en +
+  sk).
 
 ## 2.2.0 - 2026-11-16
 
